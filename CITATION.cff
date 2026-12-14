@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please cite it as below."
+title: "2026-2027 Indoor Houseplant Daily Light Integral (DLI), PPFD & Window-Aspect Matrix (90 Species)"
+version: "1.0.0"
+date-released: "2026-12-14"
+license: CC-BY-4.0
+url: "https://ripleysnest.com/pages/indoor-houseplant-dli-and-window-light-guide"
+authors:
+  - name: "Ripleys Nest"
+    city: "Lake District"
+    country: "GB"

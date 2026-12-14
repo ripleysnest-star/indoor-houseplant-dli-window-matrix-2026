@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 560" width="960" height="560" role="img" aria-labelledby="title desc">
+  <title id="title">Indoor Window Orientation Light Attenuation vs Houseplant Daily Light Integral (DLI) Bands</title>
+  <desc id="desc">Technical diagram comparing indoor daylight Daily Light Integral falloff from glazing across South, East/West, and North windows against Purdue Extension HO-238-W low, medium, high, and very high houseplant DLI bands.</desc>
+  <rect width="960" height="560" fill="#ffffff"/>
+  <text x="480" y="38" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="20" font-weight="700" fill="#111827">Indoor Window Distance Attenuation vs. Houseplant DLI Bands</text>
+  <text x="480" y="60" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" fill="#4b5563">Illustrative clear-sky double-glazed indoor attenuation (Northern Hemisphere ~40-53 deg N) vs. Purdue HO-238-W DLI requirements (mol m-2 d-1)</text>
+
+  <!-- Band shading inside plot area x=100..660, y=95..455 (height=360, scale 0..24 mol/m2/d => 15px per mol) -->
+  <!-- Very High 18-24: y=95..185 -->
+  <rect x="100" y="95" width="560" height="90" fill="#fef3c7"/>
+  <!-- High 12-18: y=185..275 -->
+  <rect x="100" y="185" width="560" height="90" fill="#ecfccb"/>
+  <!-- Medium 6-12: y=275..365 -->
+  <rect x="100" y="275" width="560" height="90" fill="#dcfce7"/>
+  <!-- Low 3-6: y=365..410 -->
+  <rect x="100" y="365" width="560" height="45" fill="#e0f2fe"/>
+  <!-- Survival <3: y=410..455 -->
+  <rect x="100" y="410" width="560" height="45" fill="#f3f4f6"/>
+
+  <!-- Gridlines -->
+  <g stroke="#cbd5e1" stroke-width="1" stroke-dasharray="4,4">
+    <line x1="100" y1="185" x2="660" y2="185"/>
+    <line x1="100" y1="275" x2="660" y2="275"/>
+    <line x1="100" y1="365" x2="660" y2="365"/>
+    <line x1="100" y1="410" x2="660" y2="410"/>
+    <line x1="212" y1="95" x2="212" y2="455"/>
+    <line x1="324" y1="95" x2="324" y2="455"/>
+    <line x1="436" y1="95" x2="436" y2="455"/>
+    <line x1="548" y1="95" x2="548" y2="455"/>
+  </g>
+
+  <!-- Axes -->
+  <line x1="100" y1="95" x2="100" y2="455" stroke="#1f2937" stroke-width="2"/>
+  <line x1="100" y1="455" x2="660" y2="455" stroke="#1f2937" stroke-width="2"/>
+
+  <!-- Y labels -->
+  <g font-family="DejaVu Sans, Arial, sans-serif" font-size="12" fill="#374151" text-anchor="end">
+    <text x="90" y="100">24</text>
+    <text x="90" y="190">18</text>
+    <text x="90" y="280">12</text>
+    <text x="90" y="370">6</text>
+    <text x="90" y="415">3</text>
+    <text x="90" y="459">0</text>
+  </g>
+  <text x="34" y="275" text-anchor="middle" transform="rotate(-90 34 275)" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" font-weight="700" fill="#1f2937">Daily Light Integral (mol m-2 d-1)</text>
+
+  <!-- X labels (0, 0.5, 1.0, 1.5, 2.0, 2.5 m) -->
+  <g font-family="DejaVu Sans, Arial, sans-serif" font-size="12" fill="#374151" text-anchor="middle">
+    <text x="100" y="476">0.0 m (sill)</text>
+    <text x="212" y="476">0.5 m</text>
+    <text x="324" y="476">1.0 m</text>
+    <text x="436" y="476">1.5 m</text>
+    <text x="548" y="476">2.0 m</text>
+    <text x="660" y="476">2.5 m</text>
+  </g>
+  <text x="380" y="504" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" font-weight="700" fill="#1f2937">Distance from Double-Glazed Window Pane (metres)</text>
+
+  <!-- Attenuation Curves (illustrative seasonal mean double-glazed daylight falloff) -->
+  <!-- South-facing: 21 -> 13.5 -> 8.5 -> 5.5 -> 3.8 -> 2.6 -->
+  <path d="M 100 140 C 160 190, 220 255, 324 327 S 520 390, 660 416" fill="none" stroke="#d97706" stroke-width="3.5"/>
+  <!-- East/West-facing: 13 -> 8.2 -> 5.0 -> 3.3 -> 2.3 -> 1.6 -->
+  <path d="M 100 260 C 165 305, 230 345, 324 380 S 520 418, 660 431" fill="none" stroke="#0f766e" stroke-width="3.5"/>
+  <!-- North-facing: 5.5 -> 3.4 -> 2.1 -> 1.4 -> 1.0 -> 0.7 -->
+  <path d="M 100 372 C 165 395, 230 412, 324 423 S 520 439, 660 444" fill="none" stroke="#2563eb" stroke-width="3.5"/>
+
+  <!-- Curve dots -->
+  <g fill="#d97706"><circle cx="100" cy="140" r="4.5"/><circle cx="212" cy="252" r="4.5"/><circle cx="324" cy="327" r="4.5"/><circle cx="436" cy="372" r="4.5"/><circle cx="548" cy="398" r="4.5"/><circle cx="660" cy="416" r="4.5"/></g>
+  <g fill="#0f766e"><circle cx="100" cy="260" r="4.5"/><circle cx="212" cy="332" r="4.5"/><circle cx="324" cy="380" r="4.5"/><circle cx="436" cy="405" r="4.5"/><circle cx="548" cy="420" r="4.5"/><circle cx="660" cy="431" r="4.5"/></g>
+  <g fill="#2563eb"><circle cx="100" cy="372" r="4.5"/><circle cx="212" cy="404" r="4.5"/><circle cx="324" cy="423" r="4.5"/><circle cx="436" cy="434" r="4.5"/><circle cx="548" cy="440" r="4.5"/><circle cx="660" cy="444" r="4.5"/></g>
+
+  <!-- Right-hand legend panel -->
+  <rect x="684" y="95" width="252" height="360" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="700" y="120" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" font-weight="700" fill="#111827">Purdue HO-238-W DLI Bands</text>
+  <rect x="700" y="132" width="14" height="14" fill="#fef3c7" stroke="#d97706"/><text x="722" y="143" font-family="DejaVu Sans, Arial, sans-serif" font-size="11.5" fill="#1f2937">18+ Very High (Cacti, Sedum)</text>
+  <rect x="700" y="156" width="14" height="14" fill="#ecfccb" stroke="#65a30d"/><text x="722" y="167" font-family="DejaVu Sans, Arial, sans-serif" font-size="11.5" fill="#1f2937">12-18 High (Trailing succulents)</text>
+  <rect x="700" y="180" width="14" height="14" fill="#dcfce7" stroke="#16a34a"/><text x="722" y="191" font-family="DejaVu Sans, Arial, sans-serif" font-size="11.5" fill="#1f2937">6-12 Medium (Ferns, Peperomia)</text>
+  <rect x="700" y="204" width="14" height="14" fill="#e0f2fe" stroke="#0284c7"/><text x="722" y="215" font-family="DejaVu Sans, Arial, sans-serif" font-size="11.5" fill="#1f2937">3-6 Low (ZZ, Pothos, Cast Iron)</text>
+  <rect x="700" y="228" width="14" height="14" fill="#f3f4f6" stroke="#6b7280"/><text x="722" y="239" font-family="DejaVu Sans, Arial, sans-serif" font-size="11.5" fill="#1f2937">&lt;3 Below maintenance floor</text>
+
+  <line x1="700" y1="262" x2="920" y2="262" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="700" y="284" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" font-weight="700" fill="#111827">Window Orientation Curves</text>
+  <line x1="700" y1="302" x2="726" y2="302" stroke="#d97706" stroke-width="3.5"/><text x="734" y="306" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" fill="#1f2937">South-facing glazing</text>
+  <line x1="700" y1="326" x2="726" y2="326" stroke="#0f766e" stroke-width="3.5"/><text x="734" y="330" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" fill="#1f2937">East / West-facing glazing</text>
+  <line x1="700" y1="350" x2="726" y2="350" stroke="#2563eb" stroke-width="3.5"/><text x="734" y="354" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" fill="#1f2937">North-facing glazing</text>
+
+  <line x1="700" y1="374" x2="920" y2="374" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="700" y="396" font-family="DejaVu Sans, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#111827">Conversion Equations</text>
+  <text x="700" y="414" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" fill="#374151">PPFD = Foot-candles x 0.20</text>
+  <text x="700" y="430" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" fill="#374151">PPFD = Lux x 0.0185 (daylight)</text>
+  <text x="700" y="446" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" fill="#374151">DLI = PPFD x Hours x 0.0036</text>
+
+  <text x="480" y="542" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" fill="#6b7280">Sources: Purdue University Extension HO-238-W; Virginia Cooperative Extension SPES-720; University of Minnesota Extension. CC BY 4.0.</text>
+</svg>

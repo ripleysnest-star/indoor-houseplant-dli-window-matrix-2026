@@ -1,0 +1,172 @@
+{
+  "$schema": "https://datapackage.org/profiles/2.0/datapackage.json",
+  "name": "indoor-houseplant-dli-window-matrix-2026",
+  "title": "2026-2027 Indoor Houseplant Daily Light Integral (DLI), PPFD & Window-Aspect Matrix (90 Species)",
+  "version": "1.0.0",
+  "homepage": "https://ripleysnest.com/pages/indoor-houseplant-dli-and-window-light-guide",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "path": "https://creativecommons.org/licenses/by/4.0/",
+      "title": "Creative Commons Attribution 4.0 International"
+    }
+  ],
+  "contributors": [
+    {
+      "title": "Ripleys Nest",
+      "role": "author",
+      "path": "https://ripleysnest.com"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Purdue University Extension HO-238-W: Measuring Daily Light Integral in a Greenhouse",
+      "path": "https://www.extension.purdue.edu/extmedia/ho/ho-238-w.pdf"
+    },
+    {
+      "title": "Virginia Cooperative Extension SPES-720: Calculating and Using Daily Light Integral",
+      "path": "https://www.pubs.ext.vt.edu/SPES/spes-720/spes-720.html"
+    },
+    {
+      "title": "University of Minnesota Extension: Lighting for Indoor Plants",
+      "path": "https://extension.umn.edu/houseplants/lighting-indoor-plants"
+    },
+    {
+      "title": "Royal Botanic Gardens, Kew — Plants of the World Online (POWO)",
+      "path": "https://powo.science.kew.org/"
+    },
+    {
+      "title": "ASPCA Toxic and Non-Toxic Plants Database",
+      "path": "https://www.aspca.org/pet-care/animal-poison-control/toxic-and-non-toxic-plants"
+    }
+  ],
+  "resources": [
+    {
+      "name": "indoor-houseplant-dli-window-matrix-2026",
+      "path": "indoor-houseplant-dli-window-matrix-2026.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "plant_id",
+            "type": "string"
+          },
+          {
+            "name": "common_name",
+            "type": "string"
+          },
+          {
+            "name": "botanical_name",
+            "type": "string"
+          },
+          {
+            "name": "growth_habit",
+            "type": "string"
+          },
+          {
+            "name": "dli_tier",
+            "type": "string"
+          },
+          {
+            "name": "purdue_dli_class",
+            "type": "number"
+          },
+          {
+            "name": "min_dli_mol_m2_d",
+            "type": "number"
+          },
+          {
+            "name": "optimal_dli_min_mol_m2_d",
+            "type": "number"
+          },
+          {
+            "name": "optimal_dli_max_mol_m2_d",
+            "type": "number"
+          },
+          {
+            "name": "optimal_ppfd_min_umol_m2_s",
+            "type": "number"
+          },
+          {
+            "name": "optimal_ppfd_max_umol_m2_s",
+            "type": "number"
+          },
+          {
+            "name": "daylight_fc_range",
+            "type": "string"
+          },
+          {
+            "name": "daylight_lux_range",
+            "type": "string"
+          },
+          {
+            "name": "window_aspect_uk_53n",
+            "type": "string"
+          },
+          {
+            "name": "window_aspect_us_40n",
+            "type": "string"
+          },
+          {
+            "name": "max_north_distance_cm",
+            "type": "number"
+          },
+          {
+            "name": "max_east_west_distance_cm",
+            "type": "number"
+          },
+          {
+            "name": "max_south_distance_cm",
+            "type": "number"
+          },
+          {
+            "name": "watering_summary",
+            "type": "string"
+          },
+          {
+            "name": "smallest_nursery_pot_cm",
+            "type": "string"
+          },
+          {
+            "name": "min_planter_opening_cm",
+            "type": "string"
+          },
+          {
+            "name": "aspca_pet_safety",
+            "type": "string"
+          },
+          {
+            "name": "aspca_pet_status_label",
+            "type": "string"
+          },
+          {
+            "name": "verification_basis",
+            "type": "string"
+          },
+          {
+            "name": "source_url_dli",
+            "type": "string"
+          },
+          {
+            "name": "source_url_plant_light",
+            "type": "string"
+          },
+          {
+            "name": "source_url_aspca",
+            "type": "string"
+          },
+          {
+            "name": "source_url_kew_powo",
+            "type": "string"
+          },
+          {
+            "name": "verified_date",
+            "type": "string"
+          }
+        ]
+      }
+    }
+  ]
+}
