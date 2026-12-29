@@ -1,0 +1,6 @@
+site_name: Indoor Houseplant DLI and Window Light Matrix (2026)
+repo_url: https://github.com/ripleysnest-star/indoor-houseplant-dli-window-matrix-2026
+theme: readthedocs
+nav:
+  - Home: index.md
+  - Reference Data: reference.md
